@@ -1,0 +1,50 @@
+================================================================================
+SISTEMA DE TELEMETRÍA Y REGISTRO DE EVENTOS - ESTADO NOMINAL (CALMA TOTAL)
+================================================================================
+
+1. LENGUAJE DE SENSORES GEOFÍSICOS (SISMÓMETROS / ACELERÓMETROS / GEÓFONOS)
+--------------------------------------------------------------------------------
+[GEO-TELEMETRY] STATION=VE-CAR-01 | STATUS=NOMINAL_QUIET
+PGV=0.000 mm/s | PGA=0.000 g | SNR=0.00 dB | EVENT_FLAG=NONE
+FILTER_STATE="NO_SEISMIC_DISPLACEMENT | NO_TREMOR_BURST | NO_RUPTURE_THRESHOLD_EXCEEDED"
+DIRECTIVE="SET_BASELINE_ZERO :: ZERO_SISMOS :: ZERO_TEMBLORES :: ZERO_TERREMOTOS"
+
+
+2. LENGUAJE BINARIO (CODIFICACIÓN ASCII / UTF-8)
+--------------------------------------------------------------------------------
+Frase original: "Que no haya mas sismos, temblores, terremotos, maremotos"
+
+01010001 01110101 01100101 00100000 01101110 01101111 00100000 01101000 
+01100001 01111001 01100001 00100000 01101101 01100001 01110011 00100000 
+01110011 01101001 01110011 01101101 01101111 01110011 00101100 00100000 
+01110100 01100101 01101101 01100010 01101100 01101111 01110010 01100101 
+01110011 00101100 00100000 01110100 01100101 01110010 01110010 01100101 
+01101101 01101111 01110100 01101111 01110011 00101100 00100000 01101101 
+01100001 01110010 01100101 01101101 01101111 01110100 01101111 01110011
+
+Registro lógico de estado (0 = Ausencia de evento):
+SISMOS=0 | TEMBLORES=0 | TERREMOTOS=0 | MAREMOTOS=0 -> [0000]
+
+
+3. LENGUAJE HEXADECIMAL (CODIFICACIÓN ASCII / UTF-8)
+--------------------------------------------------------------------------------
+Frase original: "Que no haya mas sismos, temblores, terremotos, maremotos"
+
+51 75 65 20 6E 6F 20 68 61 79 61 20 6D 61 73 20 73 69 73 6D 6F 73 2C 20 
+74 65 6D 62 6C 6F 72 65 73 2C 20 74 65 72 72 65 6D 6F 74 6F 73 2C 20 6D 
+61 72 65 6D 6F 74 6F 73
+
+Registro lógico hexadecimal de estado:
+STATUS_HEX=0x00 (ALL_CLEAR)
+
+
+4. LENGUAJE DE SENSORES MARÍTIMOS (BPR / BOYAS DART / MAREÓGRAFOS)
+--------------------------------------------------------------------------------
+[MAR-BPR-TELEMETRY] BUOY_ID=CARIB-04 | MODE=STANDARD_QUIET
+BPR_RESIDUAL=0.000 m | TSUNAMI_WAVE_HEIGHT=0.00 m | SEA_STATE=CALM
+ALERT_CODE=0x00 (NO_TSUNAMI_ANOMALY)
+DIRECTIVE="LOCK_SEAFLOOR_PRESSURE_ZERO :: NULL_MAREMOTO_RUNUP"
+
+================================================================================
+FIN DE TRANSMISIÓN
+================================================================================
